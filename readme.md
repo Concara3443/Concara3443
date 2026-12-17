@@ -1,118 +1,55 @@
-<h2><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> Hello, i`m Guillermo Cortés! <img src="https://media.giphy.com/media/PiuVH04cd9JcmqqWKK/giphy.gif" width="50"></h2>
-<p><em>Director and Lead Developer for <a href="https://mediteavirtual.es/">Meditea</a>
-</em></p>
-<p><em>Discord bot developer for <a href="https://discord.comunidadgladiator.com">Gladiator Community</a>, <a href="https://discord.gg/UpvpkUbGdA">480 Crew</a> and <a href="https://discord.gg/dmMRQgH3tu">480 RolePlay</a>
-</em></p>
+<h2>Hi, I'm Guillermo Cortés ✈️</h2>
 
-### 📫 Like to meet me?
+<p><em>Aeronautical Management student at UAB · Aeronautical Operations Agent at Aeroclub de Barcelona-Sabadell · Self-taught developer who builds the tools aviation people (and gaming communities) actually use.</em></p>
 
-[![Twitter Follow](https://img.shields.io/twitter/follow/concara3443?label=Follow)](https://twitter.com/intent/follow?screen_name=concara3443)
+[![Website](https://img.shields.io/badge/guillermocort.es-0A66C2?style=flat&logo=googlechrome&logoColor=white)](https://guillermocort.es)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cortesguillermo/)
+[![Email](https://img.shields.io/badge/iam@guillermocort.es-555?style=flat&logo=maildotru&logoColor=white)](mailto:iam@guillermocort.es)
 ![GitHub followers](https://img.shields.io/github/followers/concara3443?label=Follow&style=social)
 
-### <img src="https://media.giphy.com/media/WFZvB7VIXBgiz3oDXE/giphy.gif" width="50"> A little more about me...  
+### 🛠️ What I work with
+
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,python,lua,html,css&perline=12" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,discordjs,nextjs,react,tailwind,vite,flask&perline=12" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite,linux,ubuntu,nginx,cloudflare,git,githubactions&perline=12" />
+</p>
+
+- **Back-end:** Node.js, Express, Flask, Socket.IO, Sequelize, MariaDB / MySQL, SQLite
+- **Front-end:** Next.js, React, Tailwind CSS, Vite, PWAs (Capacitor, MapLibre)
+- **Bots:** discord.js, Lavalink, Baileys (WhatsApp)
+- **Infra:** my own Ubuntu VPS + dedicated server — nginx, systemd, Cloudflare, fail2ban, automated backups
+- **Gaming:** FiveM (Lua) servers for 480 Crew / 480 RolePlay
+- **Optimisation:** Google OR-Tools (CP-SAT) for scheduling
+
+### 🌐 Live projects
+
+| Project | What it is |
+|---|---|
+| [**guillermocort.es**](https://guillermocort.es) | My portfolio — Next.js + Tailwind |
+| [**Comunidad Gladiator**](https://comunidadgladiator.com) | Lead developer: web platform (Discord login, whitelist exams, Tebex store, player profiles), Discord bots and game servers for a community of 100k+ players |
+| [**Fly & Grow Sabadell**](https://flyandgrow.es) | Website and registration system for the university aeronautical congress at UAB Campus Sabadell, built solo end to end |
+| [**GateManager**](https://github.com/Concara3443/gatemanager) | Gate/stand allocation for IVAO virtual ATC: Schengen filtering, wingspan and terminal rules |
+| [**SAR Planner**](https://guillermocort.es/sar/) | Search & rescue and aerial-photo flight planner for MSFS: IAMSAR patterns, GTN750-accurate turns, `.pln` and ICAO flight plans for VATSIM |
+| [**MediteaDJ**](https://github.com/Concara3443/MediteaDJv4) | Discord music bot (YouTube, Spotify, SoundCloud, Bandcamp) with a real-time web dashboard |
+| [**WhatsAV**](https://github.com/Concara3443/WhatsAV) | WhatsApp bot for pilots: METAR, TAF and flight calculators |
+| **Autoschedlr** | Automatic weekly flight-instruction scheduling for ATO/DTO flight schools (CP-SAT) |
+| [**South Handling portal**](https://guillermocort.es/south/) | Shift tracking and payroll simulation for airport ground staff |
+
+Smaller things: [auto-tiktok](https://github.com/Concara3443/auto-tiktok) · [Organizador-fotos](https://github.com/Concara3443/Organizador-fotos) · [F1-Pilots-Ranking](https://github.com/Concara3443/F1-Pilots-Ranking) · [Menu-Creator](https://github.com/Concara3443/Menu-Creator)
+
+### ✈️ A little more about me
 
 ```javascript
-const Guillermo = {
-    code: ["Javascript", "Python"],
-    askMeAbout: ["Aviation", "Discord Bots", "Tech"],
-    technologies: {
-        backEnd: {
-            js: "Node",
-        },
-        devOps: ["Heroku", "Oracle"],
-        databases: "MySql",
-    },
-    currentFocus: "Discord Bots Development",
-    funFact: "There are two ways to write error-free programs; only the third one works"
+const guillermo = {
+  studying: "Aeronautical Management @ UAB (3rd year)",
+  workingAt: "Aeroclub de Barcelona-Sabadell — flight ops",
+  previously: ["Flight Coordinator @ South, Barcelona-El Prat", "Director @ Meditea Virtual (IVAO)"],
+  code: ["JavaScript", "TypeScript", "Python", "Lua", "SQL"],
+  askMeAbout: ["Aviation", "Flight sim (MSFS, IVAO, VATSIM)", "Discord bots", "Self-hosting"],
+  languages: ["Spanish", "Catalan", "English", "a bit of Chinese"],
+  funFact: "There are two ways to write error-free programs; only the third one works",
 };
 ```
-
----
-
-<!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-764%20hrs%2054%20mins-blue?style=flat)
-
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-74%20hrs%2013%20mins-blue?style=flat)
-
-![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
-
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-31.58%20million%20lines%20of%20code-blue?style=flat)
-
-**🐱 My GitHub Data** 
-
-> 📦 ? Used in GitHub's Storage 
- > 
-> 🏆 696 Contributions in the Year 2026
- > 
-> 💼 Opted to Hire
- > 
-> 📜 10 Public Repositories 
- > 
-> 🔑 0 Private Repositories 
- > 
-**I'm an Early 🐤** 
-
-```text
-🌞 Morning                1099 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.92 % 
-🌆 Daytime                3490 commits        ███████████░░░░░░░░░░░░░░   44.22 % 
-🌃 Evening                2886 commits        █████████░░░░░░░░░░░░░░░░   36.56 % 
-🌙 Night                  418 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.30 % 
-```
-📅 **I'm Most Productive on Wednesday** 
-
-```text
-Monday                   1230 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.58 % 
-Tuesday                  1294 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.39 % 
-Wednesday                1339 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.96 % 
-Thursday                 1067 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.52 % 
-Friday                   826 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.46 % 
-Saturday                 1000 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.67 % 
-Sunday                   1137 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.41 % 
-```
-
-
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: Europe/Madrid
-
-💬 Programming Languages: 
-No Activity Tracked This Week
-
-🔥 Editors: 
-No Activity Tracked This Week
-
-🐱‍💻 Projects: 
-No Activity Tracked This Week
-
-💻 Operating System: 
-No Activity Tracked This Week
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-No AI Coding Activity Tracked This Week
-```
-
-**I Mostly Code in JavaScript** 
-
-```text
-JavaScript               42 repos            ████████████████░░░░░░░░░   62.69 % 
-Python                   12 repos            ████░░░░░░░░░░░░░░░░░░░░░   17.91 % 
-Lua                      6 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.96 % 
-TypeScript               3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.48 % 
-HTML                     2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.99 % 
-```
-
-
-
-**Timeline**
-
-![Lines of Code chart](https://raw.githubusercontent.com/Concara3443/Concara3443/main/assets/bar_graph.png)
-
-
- Last Updated on 01/11/2026 03:15:26 UTC
-<!--END_SECTION:waka-->
-
-NOTE: Top languages does not indicate my skill level or anything like that. It is just a metric of which languages have been hosted by me on GitHub based on the usage across repositories. There are others which I haven't put up on GitHub.
