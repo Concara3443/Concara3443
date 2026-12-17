@@ -1,12 +1,26 @@
 # Guillermo Cortés
 
-Operations Co-Lead at Aeroclub de Barcelona-Sabadell and Aeronautical Management student at UAB.
+<p><em>Operations Co-Lead at Aeroclub de Barcelona-Sabadell
+<br/>Director and Lead Developer for <a href="https://mediteavirtual.es/">Meditea</a>
+<br/>Lead developer for <a href="https://comunidadgladiator.com">Gladiator Community</a>, <a href="https://discord.gg/UpvpkUbGdA">480 Crew</a> and <a href="https://discord.gg/dmMRQgH3tu">480 RolePlay</a>
+</em></p>
 
-I write software for aviation operations and online communities. At the aeroclub I run flight operations with one other person and build the internal apps we use every day. Before that I was a flight coordinator for South at Barcelona-El Prat, handling A320 family turnarounds for Vueling.
+Aeronautical Management student at UAB, graduating in 2027. I build software for aviation operations and for gaming communities; my Discord bots serve over 130,000 users. Before the aeroclub I was Operations Supervisor at South Europe Ground Services, Barcelona-El Prat.
 
 [![Website](https://img.shields.io/badge/guillermocort.es-0A66C2?style=flat&logo=googlechrome&logoColor=white)](https://guillermocort.es)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cortesguillermo/)
 [![Email](https://img.shields.io/badge/iam@guillermocort.es-555?style=flat&logo=gmail&logoColor=white)](mailto:iam@guillermocort.es)
+
+## Experience
+
+| Role | Organisation | Period |
+|---|---|---|
+| Operations Co-Lead | Aeroclub de Barcelona-Sabadell | May 2026 to present |
+| Organizer and Webmaster | Fly & Grow Sabadell | Jan 2026 to present |
+| Operations Supervisor | South Europe Ground Services, Barcelona-El Prat | Feb 2025 to May 2026 |
+| Lead Developer | Gladiator Community | May 2022 to present |
+
+Airport certifications: local procedures (NSP-040), restricted area pass (PCP), airside driving (AVSAF-C), AVSEC, and Iberia load and balance sheets.
 
 ## Stack
 
