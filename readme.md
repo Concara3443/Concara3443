@@ -45,3 +45,4 @@ const Guillermo = {
 - [SAR Planner](https://guillermocort.es/sar/), to plan search and rescue flights in MSFS
 - [MediteaDJ](https://github.com/Concara3443/MediteaDJv4), a music bot for Discord
 - [WhatsAV](https://github.com/Concara3443/WhatsAV), an aviation bot for WhatsApp
+- My home server, with Jellyfin, Immich, Sonarr, Radarr and qBittorrent
