@@ -1,48 +1,35 @@
-<h2><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> Hello, I'm Guillermo Cortés! <img src="https://media.giphy.com/media/PiuVH04cd9JcmqqWKK/giphy.gif" width="50"></h2>
-<p><em>Aeronautical Management student at UAB, working in flight operations at Aeroclub de Barcelona-Sabadell
-</em></p>
-<p><em>Director and Lead Developer for <a href="https://mediteavirtual.es/">Meditea</a>
-</em></p>
-<p><em>Lead developer for <a href="https://comunidadgladiator.com">Gladiator Community</a>, <a href="https://discord.gg/UpvpkUbGdA">480 Crew</a> and <a href="https://discord.gg/dmMRQgH3tu">480 RolePlay</a>
-</em></p>
+# Guillermo Cortés
 
-### 📫 Like to meet me?
+Operations Co-Lead at Aeroclub de Barcelona-Sabadell and Aeronautical Management student at UAB.
 
-[![Website](https://img.shields.io/badge/Website-guillermocort.es-blue)](https://guillermocort.es)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-cortesguillermo-blue)](https://www.linkedin.com/in/cortesguillermo/)
-[![Twitter Follow](https://img.shields.io/twitter/follow/concara3443?label=Follow)](https://twitter.com/intent/follow?screen_name=concara3443)
-![GitHub followers](https://img.shields.io/github/followers/concara3443?label=Follow&style=social)
+I write software for aviation operations and online communities. At the aeroclub I run flight operations with one other person and build the internal apps we use every day. Before that I was a flight coordinator for South at Barcelona-El Prat, handling A320 family turnarounds for Vueling.
 
-### <img src="https://media.giphy.com/media/WFZvB7VIXBgiz3oDXE/giphy.gif" width="50"> A little more about me...  
+[![Website](https://img.shields.io/badge/guillermocort.es-0A66C2?style=flat&logo=googlechrome&logoColor=white)](https://guillermocort.es)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cortesguillermo/)
+[![Email](https://img.shields.io/badge/iam@guillermocort.es-555?style=flat&logo=gmail&logoColor=white)](mailto:iam@guillermocort.es)
 
-```javascript
-const Guillermo = {
-    code: ["Javascript", "Typescript", "Python", "Lua"],
-    askMeAbout: ["Aviation", "Flight Sim", "Discord Bots", "Tech"],
-    technologies: {
-        frontEnd: {
-            js: ["React", "Next.js"],
-            css: "Tailwind",
-        },
-        backEnd: {
-            js: ["Node", "Express"],
-            python: "Flask",
-        },
-        devOps: ["Linux VPS", "Nginx", "Cloudflare"],
-        databases: ["MariaDB", "MySql", "SQLite"],
-    },
-    currentFocus: "Gladiator Community and aviation tools",
-    funFact: "There are two ways to write error-free programs; only the third one works"
-};
-```
+## Stack
 
-### Some things I've made
+<img src="https://skillicons.dev/icons?i=js,ts,python,lua,nodejs,express,nextjs,react,tailwind,flask,mysql,sqlite,linux,nginx,cloudflare,githubactions&perline=16" />
 
-- My website, [guillermocort.es](https://guillermocort.es)
-- The web and Discord bots of [Comunidad Gladiator](https://comunidadgladiator.com)
-- The website of [Fly & Grow Sabadell](https://flyandgrow.es), an aeronautical congress at UAB Sabadell
-- [GateManager](https://github.com/Concara3443/gatemanager), to assign gates and stands for IVAO ATC
-- [SAR Planner](https://guillermocort.es/sar/), to plan search and rescue flights in MSFS
-- [MediteaDJ](https://github.com/Concara3443/MediteaDJv4), a music bot for Discord
-- [WhatsAV](https://github.com/Concara3443/WhatsAV), an aviation bot for WhatsApp
-- My home server, with Jellyfin, Immich, Sonarr, Radarr and qBittorrent
+| Area | Tools |
+|---|---|
+| Languages | JavaScript, TypeScript, Python, Lua, SQL |
+| Back end | Node.js, Express, Flask, Socket.IO, discord.js |
+| Front end | Next.js, React, Tailwind CSS, Vite |
+| Data | MariaDB, MySQL, SQLite |
+| Infrastructure | Ubuntu servers, nginx, systemd, Cloudflare, GitHub Actions |
+| Home lab | Jellyfin, Immich, Sonarr, Radarr, Bazarr, qBittorrent, Caddy |
+
+## Projects
+
+| Project | Description | Built with |
+|---|---|---|
+| [guillermocort.es](https://guillermocort.es) | Personal website | Next.js, TypeScript, Tailwind |
+| [Comunidad Gladiator](https://comunidadgladiator.com) | Web platform, Discord bots and FiveM servers for a community of over 100k players | Node.js, Express, MariaDB, Lua |
+| [Fly & Grow Sabadell](https://flyandgrow.es) | Website and registration system for the aeronautical congress at UAB Campus Sabadell | HTML, Node.js, MySQL |
+| [GateManager](https://github.com/Concara3443/gatemanager) | Gate and stand assignment for IVAO ATC, with Schengen and wingspan rules | Python |
+| [SAR Planner](https://guillermocort.es/sar/) | Search and rescue flight planner for MSFS that exports `.pln` and ICAO flight plans | JavaScript |
+| Autoschedlr | Weekly flight instruction scheduling for flight schools | Python, OR-Tools CP-SAT |
+| [MediteaDJ](https://github.com/Concara3443/MediteaDJv4) | Discord music bot with a live web dashboard | Node.js, Lavalink, Socket.IO |
+| [WhatsAV](https://github.com/Concara3443/WhatsAV) | WhatsApp bot with METAR, TAF and flight calculators | Node.js, Baileys |
