@@ -36,12 +36,12 @@ const Guillermo = {
 };
 ```
 
-### 🛫 Some things I've made
+### Some things I've made
 
-- [guillermocort.es](https://guillermocort.es): my website
-- [Comunidad Gladiator](https://comunidadgladiator.com): web, Discord bots and game servers
-- [Fly & Grow Sabadell](https://flyandgrow.es): website and sign-ups for the aeronautical congress at UAB Sabadell
-- [GateManager](https://github.com/Concara3443/gatemanager): gate and stand assignment for IVAO ATC
-- [SAR Planner](https://guillermocort.es/sar/): SAR and aerial photo flight planner for MSFS
-- [MediteaDJ](https://github.com/Concara3443/MediteaDJv4): music bot for Discord
-- [WhatsAV](https://github.com/Concara3443/WhatsAV): aviation bot for WhatsApp (METAR, TAF, calculators)
+- My website, [guillermocort.es](https://guillermocort.es)
+- The web and Discord bots of [Comunidad Gladiator](https://comunidadgladiator.com)
+- The website of [Fly & Grow Sabadell](https://flyandgrow.es), an aeronautical congress at UAB Sabadell
+- [GateManager](https://github.com/Concara3443/gatemanager), to assign gates and stands for IVAO ATC
+- [SAR Planner](https://guillermocort.es/sar/), to plan search and rescue flights in MSFS
+- [MediteaDJ](https://github.com/Concara3443/MediteaDJv4), a music bot for Discord
+- [WhatsAV](https://github.com/Concara3443/WhatsAV), an aviation bot for WhatsApp
