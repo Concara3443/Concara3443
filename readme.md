@@ -5,7 +5,7 @@
 <br/>Lead developer for <a href="https://comunidadgladiator.com">Gladiator Community</a>, <a href="https://discord.gg/UpvpkUbGdA">480 Crew</a> and <a href="https://discord.gg/dmMRQgH3tu">480 RolePlay</a>
 </em></p>
 
-Aeronautical Management student at UAB, graduating in 2027. I build software for aviation operations and for gaming communities; my Discord bots serve over 130,000 users. Before the aeroclub I was Operations Supervisor at South Europe Ground Services, Barcelona-El Prat.
+Aeronautical Management student at UAB, graduating in 2027. I build software for aviation operations and for gaming communities; my Discord bots serve over 130,000 users.
 
 [![Website](https://img.shields.io/badge/guillermocort.es-0A66C2?style=flat&logo=googlechrome&logoColor=white)](https://guillermocort.es)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cortesguillermo/)
