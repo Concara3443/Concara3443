@@ -20,8 +20,6 @@ Aeronautical Management student at UAB, graduating in 2027. I build software for
 | Operations Supervisor | South Europe Ground Services, Barcelona-El Prat | Feb 2025 to May 2026 |
 | Lead Developer | Gladiator Community | May 2022 to present |
 
-Airport certifications: local procedures (NSP-040), restricted area pass (PCP), airside driving (AVSAF-C), AVSEC, and Iberia load and balance sheets.
-
 ## Stack
 
 <img src="https://skillicons.dev/icons?i=js,ts,python,lua,nodejs,express,nextjs,react,tailwind,flask,mysql,sqlite,linux,nginx,cloudflare,githubactions&perline=16" />
